@@ -12,24 +12,33 @@
   <header><img src="logo.png" alt=""><h1>CS <span>Basher</span></h1></header>
   <p class="tagline">Built by a CS student who got tired of typing the same answers into application forms over and over.</p>
 
-  <p>Applying for internships is a numbers game: you send a lot of applications, and every one asks for your name, school, GPA, graduation date and "How did you hear about us?" again. CS Basher does that typing for you. It finds new internship and new-grad software jobs every 2 hours, and its Chrome extension fills in the forms in your own browser. You read each one and press Submit yourself. It never applies for you behind your back.</p>
+  <p>Applying for internships is a numbers game: you send a lot of applications, and every one asks for your name, school, GPA, graduation date and "How did you hear about us?" again. CS Basher does that typing for you. It finds new internship and new-grad software jobs, shows how well each one fits your resume, and fills in the forms in your own Chrome. You read each one and press Submit yourself. It never applies for you behind your back.</p>
+
+  <p><a class="try" href="https://github.com/Kostia20034/Job-Search#install">Install it</a> &nbsp; <a href="https://github.com/Kostia20034/Job-Search">Source code</a></p>
+
+  <img class="shot" src="extension.png" alt="The extension on a company's form: 7 fields filled, the AI's draft in yellow, one empty field in red">
 
   <h2>What it does</h2>
   <ul>
-    <li><b>Finds jobs:</b> new internships and new-grad roles from Greenhouse, Lever, Ashby, Workday and company sites, newest first. You can filter by title, city or state, remote, date posted, and internship or new grad.</li>
-    <li><b>Fills the boring parts:</b> your contact info, school, work history, resume upload, cover letter, and those long dropdowns. It works on Workday too, which everybody hates.</li>
-    <li><b>Drafts the rest with AI:</b> short questions get drafts from your own resume, outlined in yellow so you know what to double-check. It never makes up experience and never guesses your work authorization.</li>
-    <li><b>Keeps track:</b> every application, including ones on LinkedIn and Handshake, is listed by day, so you know where you applied this week.</li>
+    <li><b>Finds jobs:</b> U.S. internships and new-grad roles from the last 7 days, checked every 2 hours while the app is open. You choose the roles: backend, frontend, data and so on.</li>
+    <li><b>Shows your match:</b> it compares the job with your resumes and lists the skills you have and the ones you miss. It leaves out jobs that ask for something you don't have, like a security clearance or years of work.</li>
+    <li><b>Fills the boring parts:</b> your contact info, school, work history and those long dropdowns, on Greenhouse, Lever, Ashby, Workday and many company sites. You attach the resume yourself, and it tells you which one fits best.</li>
+    <li><b>Drafts the rest with AI:</b> short questions get drafts from your own resume, outlined in yellow so you know what to double-check. Work permission is never left to the AI: it comes from your profile, or stays empty for you.</li>
     <li><b>Learns as you go:</b> if you fix an answer, it remembers it for the next form.</li>
+    <li><b>Keeps track:</b> what you sent, and what the companies answered.</li>
   </ul>
 
+  <img class="shot" src="today.png" alt="Today: jobs with their match, best first">
+  <img class="shot" src="applications.png" alt="Applications: what was sent and each company's answer">
+  <p class="muted">The person and the companies in these pictures are made up.</p>
+
   <h2>Free and private</h2>
-  <p>It runs on your own laptop (Windows or Mac). Your resume, profile and answers stay there. There is no CS Basher server, no account and no subscription. The AI uses free Groq or Gemini keys that you make yourself.</p>
+  <p>It runs on your own computer (Windows or Mac). Your resume, profile and answers are saved there. There is no CS Basher server, no account and no subscription. The AI uses free Groq or Gemini keys that you make yourself.</p>
 
   <h2>Gmail (optional)</h2>
-  <p>You can connect Gmail with read-only access. The app then reads, on your computer, the verification emails that application sites send you, and spots company replies: online assessments with their deadlines, interviews, rejections. It never sends, changes or deletes email. Details: <a href="privacy.html">Privacy policy</a>.</p>
+  <p>You can connect Gmail with read-only access. The app then finds company replies on your computer and marks the application: test, interview, rejected or offer. It never sends, changes or deletes email. Details: <a href="privacy.html">Privacy policy</a>.</p>
 
-  <footer>A student side project, shared with a few friends. Good luck with the job hunt! <a href="privacy.html">Privacy policy</a></footer>
+  <footer>A student side project. Good luck with the job hunt! <a href="privacy.html">Privacy policy</a></footer>
 </main>
 </body>
 </html>

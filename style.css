@@ -12,3 +12,4 @@ ul { padding-left: 22px; }
 footer { margin-top: 48px; color: #8a94ab; font-size: 15px; }
 
 a.try { display: inline-block; padding: 6px 14px; border-radius: 999px; background: #e4572e; color: #fff; text-decoration: none; font-weight: 600; }
+.shot { display: block; width: 100%; margin: 20px 0; border: 1px solid #26334f; border-radius: 10px; }
